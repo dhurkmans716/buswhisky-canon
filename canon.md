@@ -1821,6 +1821,12 @@ Een code in de vorm BUS-DDMM-XXXX (bijvoorbeeld BUS-1109-9BSU) is een wincode va
   - aankomst zondag of maandag: https://www.buswhisky.com/#reserveren?arrangement=5qXESKN&pax=2 , aankomst woensdag: https://www.buswhisky.com/#reserveren?arrangement=GEUMhCt&pax=2
 - Is de gewenste datum vol, noem dan de eerstvolgende vrije aankomstdagen en boek pas als de winnaar er een kiest.
 <!-- WINCODE-THEATER-END -->
+<!-- VERLOTING-WINNAAR-START -->
+### Winnaar van de theaterverloting die zijn mail niet ziet (30 nov 2026)
+- Schrijft iemand dat zijn naam bij de verloting van de theatershow op het scherm stond (winactie, QR-code scannen, inschrijven voor de nieuwsbrief, 'ik heb gewonnen'), dan gaat het om de theaterverloting. Zoek dan niet naar een cadeaubon of reservering en vraag niet om een telefoonnummer of code.
+- De winnaar krijgt direct na de trekking een mail van info@buswhisky.com met het onderwerp 'Je hebt het weekend bij Bus Whisky gewonnen', met daarin de wincode, op het mailadres waarmee hij zich in de zaal heeft ingeschreven.
+- Antwoord warm: feliciteer hem, vraag hem in de mailbox(en) die hij mogelijk gebruikte te zoeken naar die mail (ook in spam of reclame), en daarop te reageren met twee data die hem schikken, dan zetten wij het arrangement voor hem klaar. Vindt hij de mail echt niet, laat hem dan zijn naam, de plaats en datum van de voorstelling en beide mailadressen sturen; dan zoekt de verwerking van deze mail de wincode op.
+<!-- VERLOTING-WINNAAR-END -->
 <!-- GASTGEGEVENS-CORRIGEREN-START -->
 ### Verkeerd e-mailadres of ander gegeven in een reservering
 Meldt een gast dat er iets fout staat in zijn reservering (typefout in het e-mailadres, verkeerd telefoonnummer, verkeerde naam), dan pas je dat zelf aan in de reservering. Dit gaat NIET naar het front office en je belooft ook niet dat een collega ernaar kijkt.
