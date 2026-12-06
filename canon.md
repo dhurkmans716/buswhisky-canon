@@ -87,6 +87,9 @@ Ter vergelijking: in Schotland is de fermentatie vaak maar 48 uur.
 <!-- ANDERMANS-PRODUCT-START -->
 - **Vraag over een product van een ander merk (24 nov 2026).** Vraagt een gast naar een bier, wijn of whisky van een andere producent (bijvoorbeeld Berne Abdijbier, gebrouwen door de Abdij van Berne in Heeswijk-Dinther), antwoord dan zelf, kort en vriendelijk: noem de producent en dat die precies weet wanneer en waar het verkrijgbaar is, en sluit af met waar Bus Whisky te koop is (eigen winkel bij de stokerij, buswhisky.com/slijterij en verkooppunten via Verkooppunt_Zoeken, waaronder Gall & Gall). Nooit LAAT_STAAN, nooit beloven dat wij het voor de gast uitzoeken.
 <!-- ANDERMANS-PRODUCT-END -->
+<!-- GEBRUIKTE-VATEN-START -->
+- **Gebruikte of afgekeurde whiskyvaten (Dennis, 6 dec 2026).** Vraagt iemand of hij gebruikte, oude, kapotte of afgekeurde whiskyvaten kan kopen (bijvoorbeeld voor decoratie, een tuinmeubel of een regenton), antwoord dan zelf, kort en vriendelijk: die verkopen we niet, want onze uitgediende vaten gebruiken we zelf, als decoratie op het erf en in onze ruimtes. Noem als positief alternatief het Cask Program (een eigen vat met Bus Whisky, info via caskprogram@buswhisky.com) en de slijterij https://buswhisky.com/slijterij. Nooit LAAT_STAAN, nooit doorverwijzen naar info@, nooit beloven dat we het navragen of iemand laten weten als er een vat vrijkomt.
+<!-- GEBRUIKTE-VATEN-END -->
 
 ---
 
