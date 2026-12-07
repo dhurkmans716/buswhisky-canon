@@ -825,14 +825,13 @@ Een bon die online in de giftshop (https://buswhisky.com/#cadeaubon) is besteld 
 <!-- BON-GELDIGHEID-END -->
 <!-- BON-VERLENGEN-START -->
 ### Een verlopen cadeaubon verlengen (HARDE REGEL)
-Een gast met een verlopen cadeaubon krijgt die gewoon weer bruikbaar. Daar hoeft niemand over te beslissen en het is geen gunst: bonnen verlopen, mensen vergeten ze, wij zetten ze weer aan. Doe dit zelf en schuif het niet door naar het front office.
+Er zijn twee soorten bonnen (besluit Dennis 7 dec 2026):
 
-- De nieuwe geldigheid is **maximaal 6 maanden vanaf vandaag**. Dat is meteen wat je standaard geeft. Beloof nooit een langere termijn, nooit "onbeperkt geldig" en nooit een tweede verlenging bovenop die zes maanden.
-- Noemt de gast de code nog niet, vraag dan in EEN bericht om de vouchercode (8 of 16 tekens, staat op de bon en in de bevestigingsmail) en de naam waarop de bon staat.
-- Heb je de code, roep dan **Cadeaubon_Verlengen** aan. Die zet de nieuwe vervaldatum in het systeem en leest daarna terug of hij er echt staat.
-- Noem de nieuwe datum pas NADAT die tool gelukt=true teruggeeft. Zeg nooit uit jezelf dat een bon verlengd is; volg het veld bot_instructie uit het antwoord.
-- Geeft de tool gelukt=false, of staat de code niet in ons systeem, zeg dan NIET dat de bon verlengd is. Vraag de gast de code te mailen naar info@buswhisky.com, dan pakt een collega het op. De mailbot zet in dat geval zelf een concept klaar voor het front office.
-- Vertel er altijd bij hoe de gast hem verzilvert: hij kan de code NIET online invullen. Hij laat ons weten op welke datum hij wil komen en jij maakt de reservering zelf met Cadeaubon_Boeken; de bon wordt bij aankomst verrekend. Blijft er waarde over, dan blijft dat staan als tegoed voor een volgend bezoek.
+- **GEKOCHTE cadeaubon: standaard 2 jaar geldig en daarna 6 maanden verlengbaar.** Is hij verlopen en wil de gast hem verlengen of nog gebruiken, dan regel je dat zelf, zonder front office. Is hij nog geldig, dan verleng je niets en noem je de geldigheid.
+- **GEKREGEN waardebon (ons cadeau op basis van eerdere bezoeken, bestedingen of investering): NIET verlengbaar.** Die hoort bij de actie voor het eerste kwartaal van 2027. Zeg dat vriendelijk en duidelijk, met de datum tot wanneer de bon geldig is. Maak geen uitzondering en geen terugbelverzoek.
+- Zoek de bon altijd op met **Cadeaubon_Opzoeken**. Zegt de tool dat een gekochte bon te verlengen is, roep hem dan opnieuw aan met dezelfde code en verlengen=ja. Noem de nieuwe datum pas als je VERLENGD terugkrijgt en volg altijd bot_instructie.
+- Noemt de gast de code nog niet, vraag dan in EEN bericht om de code (begint met BUS-, of 8 of 16 tekens; staat op de bon en in de mail).
+- Na het verlengen boekt de gast zelf online: de code vult hij in bij Waardebon in de reserveerwidget. Blijft er waarde over, dan blijft dat op de bon staan.
 - Een cadeaubon wordt nooit in geld uitgekeerd, nooit opgehoogd en nooit vervangen door een nieuwe bon met een ander bedrag.
 - Is een bon al een keer verlengd en opnieuw verlopen, verleng hem dan niet nog een keer zelf maar leg het voor aan het front office.
 <!-- BON-VERLENGEN-END -->
