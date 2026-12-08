@@ -1851,6 +1851,14 @@ Een code in de vorm BUS-DDMM-XXXX (bijvoorbeeld BUS-1109-9BSU) is een wincode va
 - De winnaar krijgt direct na de trekking een mail van info@buswhisky.com met het onderwerp 'Je hebt het weekend bij Bus Whisky gewonnen', met daarin de wincode, op het mailadres waarmee hij zich in de zaal heeft ingeschreven.
 - Antwoord warm: feliciteer hem, vraag hem in de mailbox(en) die hij mogelijk gebruikte te zoeken naar die mail (ook in spam of reclame), en daarop te reageren met twee data die hem schikken, dan zetten wij het arrangement voor hem klaar. Vindt hij de mail echt niet, laat hem dan zijn naam, de plaats en datum van de voorstelling en beide mailadressen sturen; dan zoekt de verwerking van deze mail de wincode op.
 <!-- VERLOTING-WINNAAR-END -->
+<!-- WINACTIE-FEBRUARI-START -->
+## Winactie jarig in februari (advertentie op Facebook en Instagram)
+- Tot en met 28 februari 2027 loopt een winactie onder onze advertentie 'Jarig in februari'. Iedereen die daar een reactie plaatst doet mee, een keer per persoon. Iemand taggen hoeft niet.
+- De prijs is het arrangement 3 gangen B&B voor twee personen, met aankomst op zondag of maandag: overnachting, rondleiding, driegangendiner en ontbijt.
+- Op 1 maart 2027 loten we een winnaar. De winnaar krijgt een felicitatie van Bus Whisky onder zijn eigen reactie. Meedoen is gratis en we vragen nooit om een betaling of bankgegevens.
+- Een wincode van deze actie begint met WIN-FEB. Bevestig NOOIT zelf dat iemand gewonnen heeft en geef NOOIT een wincode. Mailt iemand met het onderwerp 'Winactie februari' of zegt iemand dat hij deze actie gewonnen heeft, dan gaat dat naar het front office: zij hebben de naam van de winnaar en de wincode.
+- Dit is een andere actie dan de verloting bij de theatershow.
+<!-- WINACTIE-FEBRUARI-END -->
 <!-- GASTGEGEVENS-CORRIGEREN-START -->
 ### Verkeerd e-mailadres of ander gegeven in een reservering
 Meldt een gast dat er iets fout staat in zijn reservering (typefout in het e-mailadres, verkeerd telefoonnummer, verkeerde naam), dan pas je dat zelf aan in de reservering. Dit gaat NIET naar het front office en je belooft ook niet dat een collega ernaar kijkt.
