@@ -914,7 +914,7 @@ Er zijn twee soorten bonnen (besluit Dennis 7 dec 2026):
 ### Speellijst theatershow (automatisch gesynct uit buswhisky.com/theatershow — niet handmatig bewerken tussen de markers)
 
 <!-- THEATERSHOW:START -->
-*Automatisch gesynct uit buswhisky.com/theatershow. Bijgewerkt: 08-12-2026 (21 voorstellingen). Controleer kaartverkoop en actuele data bij het theater.*
+*Automatisch gesynct uit buswhisky.com/theatershow. Bijgewerkt: 09-12-2026 (21 voorstellingen). Controleer kaartverkoop en actuele data bij het theater.*
 
 - vrijdag 11 september 2026: Amersfoort, Flint (muziek: Erwin Nyhoff)
 - woensdag 16 september 2026: Uden, Markant (muziek: Björn van der Doelen)
