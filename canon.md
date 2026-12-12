@@ -600,6 +600,13 @@ Bron: heischehoeve.com/bekijk-locatie. Gebruik deze aantallen als maximum per op
 - Is er al een bezichtigingsmoment toegezegd, trek dat in hetzelfde antwoord netjes in.
 <!-- UITVAART:END -->
 <!-- BESLUITEN-LEIDING -->
+<!-- BESLUIT-B20261212-1145:START -->
+## Besluit 12 dec 2026: Phonecare naar postvak in
+
+- Vragen die via Phonecare binnenkomen gaan naar het postvak in en worden zo opgepakt.
+- Antwoord: bevestig dat het bericht ontvangen is en in behandeling wordt genomen.
+- (besluit 2026-12-12, casus Antionette Mulders)
+<!-- BESLUIT-B20261212-1145:END -->
 
 
 ---
