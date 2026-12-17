@@ -929,21 +929,8 @@ Er zijn twee soorten bonnen (besluit Dennis 7 dec 2026):
 ### Speellijst theatershow (automatisch gesynct uit buswhisky.com/theatershow — niet handmatig bewerken tussen de markers)
 
 <!-- THEATERSHOW:START -->
-*Automatisch gesynct uit buswhisky.com/theatershow. Bijgewerkt: 17-12-2026 (21 voorstellingen). Controleer kaartverkoop en actuele data bij het theater.*
+*Automatisch gesynct uit buswhisky.com/theatershow. Bijgewerkt: 17-12-2026 (8 komende voorstellingen). Alleen voorstellingen vanaf vandaag; noem nooit een voorstelling met een datum in het verleden. Controleer kaartverkoop en actuele data bij het theater.*
 
-- vrijdag 11 september 2026: Amersfoort, Flint (muziek: Erwin Nyhoff)
-- woensdag 16 september 2026: Uden, Markant (muziek: Björn van der Doelen)
-- donderdag 17 september 2026: Roosendaal, De Kring (muziek: Björn van der Doelen)
-- vrijdag 2 oktober 2026: Hendrik Ido Ambacht, CC Cascade (muziek: Erwin Nyhoff)
-- vrijdag 9 oktober 2026: Helmond, Theater het Speelhuis (muziek: Erwin Nyhoff)
-- zaterdag 17 oktober 2026: Winschoten, Cultuurhuis De Klinker (muziek: Erwin Nyhoff)
-- donderdag 29 oktober 2026: Weert, Munttheater (muziek: Erwin Nyhoff)
-- zaterdag 7 november 2026: Oosterhout, Theater de Bussel (muziek: Björn van der Doelen)
-- zondag 8 november 2026: Gorredijk, De Skans (muziek: Erwin Nyhoff)
-- vrijdag 20 november 2026: Roermond, Theater de Oranjerie (muziek: Björn van der Doelen)
-- vrijdag 27 november 2026: Wijchen, Theater 't Mozaïek (muziek: Björn van der Doelen)
-- zondag 29 november 2026: Coevorden, Theater Hofpoort (muziek: Erwin Nyhoff)
-- woensdag 2 december 2026: Goirle, CC Jan van Besouw (muziek: Björn van der Doelen)
 - zaterdag 9 januari 2027: Mill, Myllesweerd (muziek: Björn van der Doelen)
 - zaterdag 16 januari 2027: Bladel, Gemeenschapscentrum BRUIS (muziek: Björn van der Doelen)
 - donderdag 28 januari 2027: Zutphen, Theater Hanzehof (muziek: Erwin Nyhoff)
