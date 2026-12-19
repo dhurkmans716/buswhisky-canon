@@ -380,6 +380,14 @@ Vraagt een gast hoe de kamers (of de B&B) eruitzien, of vraagt hij om foto's of 
 - Werkwijze achter de schermen: zet in de notitie van de reservering FACTUUR GEVRAAGD met het mailadres, zodat de kassa de bon apart houdt, en plan voor de eerste werkdag na het bezoek de taak om de kassabon in Nappkin op te zoeken en als antwoord in hetzelfde mailgesprek naar de gast te sturen. Is de bon niet te vinden, dan gaat er een korte interne vraag naar het front office en niets naar de gast.
 - Dit geldt niet voor bedrijfsuitjes, vergaderingen en bruiloften: daar komt de eindfactuur uit KMT na afloop (zie 9a-1).
 <!-- FACTUUR-ONLINE-BOEKING-END -->
+<!-- FACTUUR-ZELF-AANVRAGEN-START -->
+- **Factuur van een cadeaubon of kassabon: de gast vraagt hem zelf aan (Dennis 19 dec 2026).** Vraagt een gast om een factuur van een cadeaubon, of van een bezoek aan restaurant, B&B of winkel dat al geweest en betaald is, stuur dan meteen deze pagina: https://buswhiskyevents.app.n8n.cloud/webhook/factuur . De gast vult zijn bedrijfsnaam en adres in en krijgt de factuur binnen een paar minuten als pdf in de mail. Vraag die gegevens dus niet zelf uit en schakel geen collega in.
+- **Cadeaubon:** nodig zijn de cadeauboncode en het e-mailadres waarmee de bon is gekocht. Dit kan direct na aankoop; de regel dat een factuur pas na afloop komt, geldt niet voor een cadeaubon. Alleen de koper kan de factuur aanvragen, niet degene die de bon kreeg.
+- **Restaurant, B&B of winkel:** nodig zijn de datum op de bon, het totaalbedrag en het bonnummer of de naam van de reservering. Dit kan pas na het bezoek, als de rekening betaald is. Voor een bezoek dat nog moet komen blijft de regel hierboven gelden: de factuur komt na afloop.
+- Staat er een verkeerde bedrijfsnaam of een verkeerd adres op de factuur van een cadeaubon, dan vult de gast de pagina opnieuw in met de juiste gegevens. Hij krijgt dan een nieuwe versie met hetzelfde nummer.
+- Lukt het de gast niet via de pagina, dan mailt hij naar info@buswhisky.com. Dat geldt ook voor een cadeaubon die niet online bij ons is gekocht of waarvan geld is teruggestort.
+- Niet voor bedrijfsuitjes, vergaderingen en bruiloften: daar komt de factuur uit KMT.
+<!-- FACTUUR-ZELF-AANVRAGEN-END -->
 - Komen met kinderen wordt sterk afgeraden: een B&B-arrangement is een 18+ beleving (NIX18, open water op terrein, geen speelvoorzieningen). Zie het volledige standpunt in §6i; vul zelf nooit een 'wel geschikte' leeftijd in.
 
 ---
