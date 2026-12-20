@@ -616,6 +616,13 @@ Bron: heischehoeve.com/bekijk-locatie. Gebruik deze aantallen als maximum per op
 - Is er al een bezichtigingsmoment toegezegd, trek dat in hetzelfde antwoord netjes in.
 <!-- UITVAART:END -->
 <!-- BESLUITEN-LEIDING -->
+<!-- BESLUIT-B20261220-1045:START -->
+## Besluit 20 dec 2026: Annuleringen naar Postvak In
+
+- Vragen over annuleringsmails horen hieronder.
+- De bot verwerkt deze mails als normale ordercommunicatie.
+- Antwoord aan de gast kort en bevestigend, zonder extra uitleg. (besluit 20 dec 2026, casus Bram van der Welle)
+<!-- BESLUIT-B20261220-1045:END -->
 <!-- BESLUIT-B20261212-1145:START -->
 ## Besluit 12 dec 2026: Phonecare naar postvak in
 
