@@ -526,7 +526,7 @@ Wil een gast met een lunch-arrangement later beginnen, breng dan meteen de offer
 - Kleine toevoegingen met een vaste prijs, zoals borrelhapjes warm & koud (EUR 5,00 p.p. excl. btw), zeg je meteen toe en verwerk je; vraag de klant daar geen bevestiging voor.
 - Zoetigheid in de pauzes: in het arrangement zit standaard een keer appeltaart bij de pauze. Vraagt de klant om zoetigheid in meer pauzes, zeg dat en vraag welke tweede zoete snack ze in gedachten hebben.
 - Presenteren en materiaal: een beamer om op te presenteren, flip-overs, post-its en stiften zijn bij een vergaderarrangement altijd aanwezig en inbegrepen. De klant hoeft niets mee te nemen.
-- Rondleiding: ruim 60 minuten, inclusief een proefglaasje whisky van 1 cl. Uitgebreider proeven kan daarna met de BUS Tafelproeverij (3 glaasjes EUR 19,50 p.p., 6 glaasjes EUR 29,50 p.p.); vraag welke.
+- Rondleiding: ruim 60 minuten, inclusief een proefglaasje whisky van 1 cl. Uitgebreider proeven kan daarna met de BUS Tafelproeverij (3 glaasjes EUR 21,50 p.p., 6 glaasjes EUR 34,50 p.p.); vraag welke.
 - Afsluitende lunch op dag 2 van een 24-uurs arrangement: niet inbegrepen (het 24-uurs heeft een lunch, op dag 1). Zet de klant op dag 2 een lunch in het programma, dan komt het lunchbuffet erbij voor EUR 27,50 p.p. excl. btw; toevoegen en noemen.
 - Definitief aantal: de klant past het zelf aan via zijn eigen pagina tot 7 dagen voor aanvang; noem die datum als echte kalenderdatum.
 <!-- VERGADER-PROGRAMMAVOORSTEL-END -->
