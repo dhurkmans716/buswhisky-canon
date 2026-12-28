@@ -71,6 +71,7 @@ Presenteer altijd als opeenvolgende mijlpalen, niet als één los oprichtingsjaa
 ## 6. Positionering (kernclaims)
 
 - Single Malt, Single Cask én Single Estate — eigen brouwgerst, gestookt op eigen boerderij ("grain to glass" / "van korrel tot borrel")
+- **Mouten doen we (nog) niet zelf (Dennis 28 dec 2026).** De gerst telen we zelf op het landgoed en we stoken op onze eigen boerderij, maar het mouten gebeurt (nog) niet bij Bus. Zeg dus nooit dat we zelf mouten of dat "alles" inclusief het mouten op dezelfde plek gebeurt.
 - Enige locatie op het Europese vasteland die whisky stoken, dineren én overnachten combineert [TE BEVESTIGEN: claim nog actueel/houdbaar]
 - Wijstwater uit de Peelrandbreuk; eigen gerst; eigen imkerij
 - Over het wijstwater: er zit wijstwater in Bus Whisky, maar een klein beetje. Omdat whisky een voedingsmiddel is, gelden strikte regels (Drinkwaterbesluit) voor onder meer ijzer en mangaan; daarom gebruiken we het wijstwater in beperkte mate. Overdrijf de rol van het wijstwater dus niet en presenteer het niet als iets dat je puur uit een glas drinkt.
