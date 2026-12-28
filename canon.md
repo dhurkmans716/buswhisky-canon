@@ -617,6 +617,14 @@ Bron: heischehoeve.com/bekijk-locatie. Gebruik deze aantallen als maximum per op
 - Is er al een bezichtigingsmoment toegezegd, trek dat in hetzelfde antwoord netjes in.
 <!-- UITVAART:END -->
 <!-- BESLUITEN-LEIDING -->
+<!-- BESLUIT-B20261228-1130:START -->
+## Besluit 28 dec 2026: Bruiloftsrondleidingen via front-office
+
+- Vragen over rondleiding of bezichtiging met een bruidspaar in verband met een bruiloft vallen hieronder.
+- De bot zegt dat een bezichtiging niet wordt toegezegd.
+- De bot zegt dat de datum altijd via de front-office loopt.
+- (besluit 2026-12-28, casus Dagmar Corbey)
+<!-- BESLUIT-B20261228-1130:END -->
 <!-- BESLUIT-B20261220-1045:START -->
 ## Besluit 20 dec 2026: Annuleringen naar Postvak In
 
